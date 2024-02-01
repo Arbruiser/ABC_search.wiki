@@ -10,4 +10,5 @@ Welcome to the BACoN wiki!
 01.02, 1h, Arthur, studied code written by teammates, added a few lines that limit the number of matches to 3
 
 29.01, 4h, Chao, added documents, updated the search code, added features, escaping errors.
+
 01.02, 0.5h Chao, added documents.
