@@ -1,6 +1,6 @@
 Welcome to the BACoN wiki!
 - Name of team member
-- Date
+- Date (in descending order)
 - Number of hours
 - Brief note on what you worked on
 
