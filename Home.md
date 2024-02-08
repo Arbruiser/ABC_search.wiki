@@ -20,4 +20,4 @@ Welcome to the BACoN wiki!
 
 03.02, 4h, Arthur, Implemented stemming and many small changes. Bugfixing. 
 
-08.02, 14:06-16:40(2.4h), Baiyi, read the boolean search tutorial and figured out how to use boolean search.
+08.02, 14:06-16:40(2.4h), Baiyi, read the boolean search tutorial and figured out how boolean searches executed in the index.
