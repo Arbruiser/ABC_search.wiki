@@ -4,9 +4,11 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
+09.02 1h, Baiyi, read the relevance-ranked search tutorial, tested group search codes.
+
 08.02 3h, Chao, add features including fuzzy search (using SBERT), exact match when using quote symbols.
 
-08.02, 14:06-16:40(2.4h), Baiyi, read the boolean search tutorial and figured out how boolean searches executed in the index.
+08.02, 14:06-16:40(2.6h), Baiyi, read the boolean search tutorial and figured out how boolean searches executed in the index.
 
 07.02 3h, Chao, integrated the query function. Added colored output (colorama). Updated the scraper for automatic scraping. Added documents.
 
