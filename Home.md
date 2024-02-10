@@ -4,6 +4,8 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
+09.02 1h, Baiyi, created front end page documents (HTML and CSS).
+
 09.02 1h, Baiyi, read the relevance-ranked search tutorial, tested group search codes.
 
 08.02 3h, Chao, add features including fuzzy search (using SBERT), exact match when using quote symbols.
