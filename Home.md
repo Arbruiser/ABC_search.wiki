@@ -4,7 +4,9 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
-10.02 2h, Baiyi, worked on the detail feature of the front-end page, designed the <h1>, <p>, <search-box> elements.
+10.02 3h, Baiyi, watched flask tutorial, wrote a Python script for running the webpage, updates the HTML file with jinja syntax.
+
+10.02 2h, Baiyi, worked on the detail feature of the front-end page, designed the h1, p, search-box elements.
 
 09.02 1h, Baiyi, created front-end page documents (HTML and CSS).
 
