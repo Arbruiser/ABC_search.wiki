@@ -4,6 +4,8 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
+11.02 1.5h, Baiyi, added a return page.
+
 10.02 3h, Baiyi, watched flask tutorial, wrote a Python script for running the webpage, updates the HTML file with jinja syntax.
 
 10.02 2h, Baiyi, worked on the detail feature of the front-end page, designed the h1, p, search-box elements.
@@ -14,7 +16,7 @@ Welcome to the BACoN wiki!
 
 08.02 3h, Chao, add features including fuzzy search (using SBERT), exact match when using quote symbols.
 
-08.02, 14:06-16:40(2.6h), Baiyi, read the boolean search tutorial and figured out how boolean searches executed in the index.
+08.02, 2.6h, Baiyi, read the boolean search tutorial and figured out how boolean searches executed in the index.
 
 07.02 3h, Chao, integrated the query function. Added colored output (colorama). Updated the scraper for automatic scraping. Added documents.
 
