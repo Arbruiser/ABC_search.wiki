@@ -4,6 +4,10 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
+15.02 1.5h, everyone, discussed our progress and tasks, had a call with Ona, finalised our work for this week
+
+15.02 3h, Arthur, Flask tutorials and experimentation 
+
 11.02 1.5h, Baiyi, added a return page.
 
 10.02 3h, Baiyi, watched flask tutorial, wrote a Python script for running the webpage, updates the HTML file with jinja syntax.
