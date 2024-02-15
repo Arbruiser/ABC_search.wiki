@@ -4,6 +4,8 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
+Week5, ~16h Chao, learned flask and integrated flask to our search engine plus project maintenance. 
+
 15.02 1.5h, everyone, discussed our progress and tasks, had a call with Ona, finalised our work for this week
 
 15.02 3h, Arthur, Flask tutorials and experimentation 
