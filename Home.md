@@ -4,7 +4,11 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
+16.02 1.5h, Baiyi, added a logo to the background.
+
 Week5, ~16h Chao, learned flask and integrated flask to our search engine plus project maintenance. 
+
+15.02 1.5h, Baiyi, fine-tuned the front page design.
 
 15.02 1.5h, everyone, discussed our progress and tasks, had a call with Ona, finalised our work for this week
 
