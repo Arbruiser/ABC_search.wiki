@@ -4,6 +4,8 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
+17.02 1h, Arthur, fixed a bug and added a landing page for when the query doesn't match anything
+
 16.02 1.5h, Baiyi, added a logo to the background.
 
 Week5, ~16h Chao, learned flask and integrated flask to our search engine plus project maintenance. 
