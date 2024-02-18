@@ -4,7 +4,7 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
-18.02 1.5h, Arthur, started working on plotting
+18.02 2.5h, Arthur, started working on plotting
 
 17.02 1h, Arthur, fixed a bug and added a landing page for when the query doesn't match anything
 
