@@ -4,6 +4,8 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
+21.02-22.02 2h, Arthur, added a super simple page to show the plots, other minor improvements
+
 18.02 6h, Arthur, implemented medical NER from Hugging Face (love the thing btw) and wrote a script that plots the most common words from 4 categories.
 
 17.02 1h, Arthur, fixed a bug and added a landing page for when the query doesn't match anything
