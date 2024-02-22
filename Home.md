@@ -4,6 +4,8 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
+22.02 8h. Trying to fix the bug that the TFIDF could not handle query with quotation marks. Improve the front end.
+
 21.02-22.02 2h, Arthur, added a super simple page to show the plots, other minor improvements
 
 18.02 6h, Arthur, implemented medical NER from Hugging Face (love the thing btw) and wrote a script that plots the most common words from 4 categories.
