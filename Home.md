@@ -4,7 +4,9 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
-22.02 8h. Trying to fix the bug that the TFIDF could not handle query with quotation marks. Improve the front end.
+24.02 2h, Baiyi, adjusted the return pages
+
+22.02 8h. Chao, Trying to fix the bug that the TFIDF could not handle querry with quotation marks. Improve the front end.
 
 21.02-22.02 2h, Arthur, added a super simple page to show the plots, other minor improvements
 
