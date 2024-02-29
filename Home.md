@@ -4,7 +4,7 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
-29.02 5h (felt like 10), Arthur, a million small changes, bugfixes and improvements before the presentation
+29.02 6h (felt like 10), Arthur, a million small changes, bugfixes and improvements before the presentation
 
 29.02 1.5h, Baiyi, added the picking random images feature to the crashing page.
 
