@@ -4,6 +4,8 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
+29.02 1.5h, Baiyi, added the picking random images feature to the crashing page.
+
 24.02 2h, Baiyi, adjusted the return pages
 
 22.02 8h. Chao, Trying to fix the bug that the TFIDF could not handle querry with quotation marks. Improve the front end.
