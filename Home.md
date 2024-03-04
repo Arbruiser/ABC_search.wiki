@@ -4,13 +4,18 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
+04.03 0.5h Baiyi, adjusted front page.
+
 29.02 6h (felt like 10), Arthur, a million small changes, bugfixes and improvements before the presentation
 
-29.02 1.5h, Baiyi, added the picking random images feature to the crashing page.
+29.02 4h, everyone, zoom meeting, discussed the slight issues, consented to the conflict features, and 
+finished the distributed tasks.
+
+29.02 1.5h, Baiyi, added the picking random images feature (Javascript) to the crashing page.
 
 24.02 2h, Baiyi, adjusted the return pages
 
-22.02 8h. Chao, Trying to fix the bug that the TFIDF could not handle querry with quotation marks. Improve the front end.
+22.02 8h. Chao, Trying to fix the bug that the TFIDF could not handle query with quotation marks. Improve the front end.
 
 21.02-22.02 2h, Arthur, added a super simple page to show the plots, other minor improvements
 
