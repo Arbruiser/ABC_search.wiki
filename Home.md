@@ -4,7 +4,7 @@ Welcome to the BACoN wiki!
 - Number of hours
 - Brief note on what you worked on
 
-09.03 8h. Debugging. New feature added: now return page shows the total returns and the time it consumes.
+09.03 8h. Chao. Debugging. New feature added: now return page shows the total returns and the time it consumes.
 04.03 0.5h Baiyi, adjusted front page.
 
 29.02 6h (felt like 10), Arthur, a million small changes, bugfixes and improvements before the presentation
